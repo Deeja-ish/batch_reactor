@@ -1,7 +1,8 @@
-duckdb
-polars
-pandas
-pyarrow
-pandera
-pytest
-dvc
+fastapi==0.141.1
+joblib==1.5.3
+scikit-learn==1.8.0
+uvicorn==0.52.0
+xgboost==3.4.1
+pydantic==2.13.4
+numpy==2.4.6
+pandas==3.0.3

@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.git/
+.env
+tests/
+notebooks/
+*.ipynb
+*.parquet
+*.csv
+.dvc/
+*.pkl
+.pytest_cache
+.vscode/
+.docs/
+
